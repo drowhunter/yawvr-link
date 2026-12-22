@@ -1,6 +1,6 @@
 # YawVR.Link
 
-A .NET 8 library for building programs that behave like a YAW motion simulator (`YawEmulator`) or drive one (`YawSender`), without touching sockets, byte codes or the ASCII formats. The protocol comes from the recovered GameLink and Unity emulator sources in this repository; see the [plan](https://claude.ai/artifact/XE9gMvxY3EdsCFQGUvFv2r) for the full inventory and the reasoning.
+A .NET 10 library for building programs that behave like a YAW motion simulator (`YawEmulator`) or drive one (`YawSender`), without touching sockets, byte codes or the ASCII formats. The protocol comes from the recovered GameLink and Unity emulator sources in this repository; see the [plan](https://claude.ai/artifact/XE9gMvxY3EdsCFQGUvFv2r) for the full inventory and the reasoning.
 
 ## Layout
 
